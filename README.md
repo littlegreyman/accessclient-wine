@@ -37,7 +37,7 @@ HDP 客户端只有 Windows 版。用 Wine 直接跑能启动，但有四个必�
 ## 安装
 
 ```bash
-git clone https://github.com/<you>/accessclient-wine.git
+git clone https://github.com/littlegreyman/accessclient-wine.git
 cd accessclient-wine
 
 # 1) 放好便携版 Wine（以 Kron4ek wine-11.23-x86 为例）
